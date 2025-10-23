@@ -1,6 +1,5 @@
 ---
 
-````markdown
 # 🩺 MediBuddy – Health Monitoring App
 
 A modern **Flutter application** for **real-time health monitoring** using an **ESP32-based IoT health sensor**.  
@@ -251,3 +250,4 @@ Developed with ❤️ by **Omkar Madkar**
 
 ```
 ```
+
